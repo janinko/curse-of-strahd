@@ -1,5 +1,6 @@
 # Strádovo prokletí
 ## Epizody
+[[083 Nedotýkat se exponátů]]  
 [[082 Ti, jejichž jména nesmíme vyslovit]]  
 [[081 Zavalení prací]]  
 [[080 Podání pomocného malíčku]]  
@@ -9,13 +10,12 @@
 [[076 Koberec versus brnění]]  
 [[075 Hostina duchů]]  
 [[074 Mrtví furt ožívají]]  
-[[073 Moc samotného Sandžora]]  
 Zbytek viz vlevo.
 ## Úkoly
 ### Nové a aktualizované
-[[Tři jantarové klíče]]  
 [[Tajemství Jantarového Chrámu]]  
 ### Probíhající
+[[Tři jantarové klíče]]  
 [[Mnohá osvobození Ravenloftská]]  
 [[Vyřešit věštbu od Madam Evy]]  
 [[Vinařství v ohrožení]]  

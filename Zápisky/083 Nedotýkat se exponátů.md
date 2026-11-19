@@ -1,0 +1,25 @@
+## 21. Oťávra
+- **Malakai** se svým golemem vyrazil druhé magicky zavřené dveře ve [[Místa - Jantarový chrám#Spodní východní chodba|spodní východní chodbě]]
+	- Vedly do [[Místa - Jantarový chrám#Druhá místnost s podstavci|další místnosti]] se třemi jantarovými podstavci, podobné té pod dírou
+- [[Osoby a skupiny#Kasimir Velikov|Kasimír]] se pokusil dotknout prostředního podstavce, ale **Rheya** ho fyzicky zastavila
+	- Báli jsme se, co mu to provede a jestli tím nevypustí nějaké zlo
+	- Na náš nátlak nám prozradil víc ze své dřívější vize od [[Osoby a skupiny#Patrina|Patriny]]
+		- Viděl v ní, že se musí dotknout "sarkofágu"
+- **Rheya** a **Nethar** ho přemlouvali, ať to nedělá, ale Kasimír byl neoblomný
+	- **Nethar** usoudil, že ho nepřesvědčí, a ustoupil
+	- Pak se zapojil **Malakai**
+	- Kasimír nakonec navrhl, že to udělá, až z chrámu odejdeme
+		- Shodli jsme se, že jestli má udělat nějakou blbost, tak radši pod naším dohledem
+- Kasimír se podstavce dotkl a chvíli se ho držel
+	- Pak se otočil, fyzicky vyčerpaný, a řekl: „Tohle není ta správná místnost.“
+		- „Entita uvnitř mi nabídla svůj dar: nechat všechny moje starosti na zemi.“
+		- „Ptal jsem se, kdo je: [[Osoby a skupiny#Taraka Medes|Taraka Medes]], hrobní červ.“
+- Pokračovali jsme v průzkumu chrámu
+	- Vydali jsme se do severozápadních dveří v hlavní síni vedoucí do [[Místa - Jantarový chrám#Místnost s kostrami|místnosti s několika kostrami]]
+- Z koster a ze stěn vylezli duchové a zaútočili na nás
+	- Zvedli kusy rozbitých dveří a zatarasili jimi vstup, čímž nás na chvíli rozdělili
+- **Nethar** v místnosti použil hůlku tajemství
+	- Napoprvé se jen zachvěla a **Malakai** ani **Aurelius** nic nenašli
+	- **Nethar** popošel a použil ji znovu
+		- Tam, kam ukázala, našel **Malakai** padací dveře ve stropě
+	- Zespod prý nejdou otevřít

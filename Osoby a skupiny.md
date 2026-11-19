@@ -274,19 +274,21 @@ Velitelka z kresby polonahé bojovnice nalezené v [[Místa - Barovie#Jantarový
 - Zbroj připomíná [[Místa - Barovie#Argynvostholt|Argynvostholt]] — možná velitelka vojáků z Argynvostholtu, kteří kdysi pobývali v chrámu
 ## Karavana
 - Karavana lidí, co se zastavila v [[Místa - Materiální pláň#Liamova tvrz|Liamově tvrzi]], než pokračovala dál na jih
-## Kazimir
+## Kasimir Velikov
 Nejstarší [[#Soumrační elfové|Soumračný elf]]
 - Má uřízlé uši — pomsta [[Strád von Zarovič|Stráda]] za smrt [[#Patrina|Patriny]]
 - Sní o své sestře [[#Patrina|Patrině]], která mu ve snech zjevuje informace o [[Místa - Barovie#Jantarový chrám|Jantarovém chrámu]]
 	- Z vize: kolmá skála vysoko v horách s vysekaným průčelím ve skalní stěně
+	- Z vize: musí se dotknout „sarkofágu“, jantarového podstavce v chrámu
+		- Po dotyku podstavce v [[Místa - Jantarový chrám#Druhá místnost s podstavci|druhé místnosti s podstavci]] prohlásil, že to není ta správná místnost
 - Sám se kdysi pokusil k chrámu dostat — došel [[Místa - Barovie#Průsmyk Tsolenka|průsmykem Tsolenka]] až k bráně u mostu přes řeku, dál se však neodvážil
 ### Patrina
-Sestra Kazimira, dávno zemřela
+Sestra Kasimira, dávno zemřela
 - Měla být [[Strád von Zarovič|Strádovou]] nevěstou
 - [[#Soumrační elfové|Soumrační elfové]] ji ukamenovali, aby ušetřili její duši
-- [[Strád von Zarovič|Strád]] se za to pomstil — mimo jiné uřízl Kazimírovi uši
+- [[Strád von Zarovič|Strád]] se za to pomstil — mimo jiné uřízl Kasimírovi uši
 - Její duše je uvězněna v [[Místa - Barovie#Ravenloft|Ravenloftu]]
-- Ve snech se zjevuje Kazimírovi
+- Ve snech se zjevuje Kasimírovi
 	- Říká, že [[Strád von Zarovič|Strád]] v [[Místa - Barovie#Jantarový chrám|Jantarovém chrámu]] získal tajemství, jak se stát upírem
 ## Koláčová Bába
 Prodavačka masových koláčů a údajná čarodějnice
@@ -371,7 +373,7 @@ Vůdce [[#Tábor Luvaše|Tábora Luvaše]], kmene [[#Vistani|Vistanců]]
 ## Lysaga †
 - Ježibaba z [[Místa - Barovie#Starý Berez|Berezu]]
 - podle [[#Davian|dědy z vinařství]] je to čarodějnice, co posílá oživlé strašáky do [[Místa - Barovie#Vinařství U mága|vinařství]] a žije ve [[Místa - Barovie#Starý Berez|Starém Berezu]]
-- podle [[#Kazimir|Kazimíra]] uctívá [[#Matka Noci|Matku noci]]
+- podle [[#Kasimir Velikov|Kasimíra]] uctívá [[#Matka Noci|Matku noci]]
 - Podle [[#Muriel]] je to starý magický tvor, loví havrany a vyrábí z nich strašáky, poletuje po okolí
 - Žije na stromě uprostřed Berezu a může ten strom ovládat svými pohyby
 - Nosí špinávé zelené šaty, jakoby porostlé mechem
@@ -857,12 +859,16 @@ Různí strážní ve vallaki
 - Žijou pod [[Místa - Barovie#Luvašův tábor|Luvašovým táborem]]
 - Podle [[Osoby a skupiny#Ismark Koljanovič|Ismarka]] soumrační elfové kladli velký odpor armádě [[Strád von Zarovič|Strádova]] otce při [[Dobývání Barovie|dobývání]] [[Místa - Barovie#Barovie, území|Barovie]]
 - Zbyli už jen muži, žádná elfka
-- Podle [[#Kazimir|Kazimíra]] žili na tomto území ještě před vznikem Barovie — vládl jim král (průměrný, ale spravedlivý), jeho syn-princ se měl stát králem
+- Podle [[#Kasimir Velikov|Kasimíra]] žili na tomto území ještě před vznikem Barovie — vládl jim král (průměrný, ale spravedlivý), jeho syn-princ se měl stát králem
 	- [[Strád von Zarovič#Rahadin|Rahadin]] odmítl poslušnost princi, byl králem vyhoštěn a z pomsty se přidal k invazní armádě, která elfy téměř vyhladila
-	- Kazimír nic neví o osudu královské rodiny
+	- Kasimír nic neví o osudu královské rodiny
 ## Sunder Halynd Liam
 Kouzelník, který žil ve své věži v [[Místa - Materiální pláň#Liamova tvrz|Liamově Tvrzi]]
 - Před mnoha lety bojoval s [[#Dávná sekta|dávnou sektou]]
+## Taraka Medes
+Entita uvězněná v prostředním jantarovém podstavci [[Místa - Jantarový chrám#Druhá místnost s podstavci|druhé místnosti s podstavci]] v [[Místa - Jantarový chrám|Jantarovém chrámu]]
+- Sama sebe nazvala „hrobní červ“
+- [[#Kasimir Velikov|Kasimírovi]] při doteku podstavce nabídla svůj dar: nechat všechny jeho starosti na zemi (odmítl)
 ## Taša Petrovna †
 Svatá bojovnice
 - Pohřbena v [[Místa - Barovie#Klášter sv. Markovie|klášteře sv. Markovie]]
@@ -904,7 +910,7 @@ Potulný národ, dělící se na několik kmenů/táborů
 	- Podle [[#Arrigal|Arrigala]] jejich povolení pochází kvůli něčemu v dávné minulosti
 		- Když se pokoušeli cestovat pryč s někým jiným, dotyčný zmizel
 - [[#Ismark Koljanovič|Ismark]] tvrdil, že snad slouží [[Strád von Zarovič|Strádovi]], protože můžou opustit [[Místa - Barovie#Barovie, území|Barovii]]
-- [[#Kazimir|Kazimir]] tvrdil, že Luvašovský tábor je nad elfy proto, aby na ně skrz ně mohl Strád dohlížet
+- [[#Kasimir Velikov|Kasimir]] tvrdil, že Luvašovský tábor je nad elfy proto, aby na ně skrz ně mohl Strád dohlížet
 - S Vistany cestují i další osoby, které sami Vistanci nejsou — např. [[#Riktavio|Riktavio]]
 - „Oči Cest" — zřejmě vistanská síť donášející [[Strád von Zarovič|Strádovi]] zprávy z cest a [[Místa#Domény hrůzy|domén]]; [[Rahadinovy dopisy|hlášení Východního okruhu]] doručila na hrad jistá Mirela z Kamii
 ### Tábor Luvaše

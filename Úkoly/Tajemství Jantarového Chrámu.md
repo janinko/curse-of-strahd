@@ -1,6 +1,6 @@
 Zjistit, co je [[Místa - Barovie#Jantarový chrám|Jantarový chrám]] zač a jestli nám pomůže porazit [[Strád von Zarovič|Stráda]]. 
 
-- [x] Najít chrám — [[Časová osa#20. Oťávra 735|20. Oťávra 735]] nás k němu dovedl [[Osoby a skupiny#Kazimir|Kazimír]]
+- [x] Najít chrám — [[Časová osa#20. Oťávra 735|20. Oťávra 735]] nás k němu dovedl [[Osoby a skupiny#Kasimir Velikov|Kasimír]]
 - [x] Osvobodit uvězněného čaroděje [[Osoby a skupiny#Aldor Quill|Aldora Quilla]] — výměnou nám řekl o [[Tři jantarové klíče|elementálově vězení]] a otevřel dveře pod balkonem
 - [x] Prozkoumat hrobku za dveřmi pod balkonem — puch v západní místnosti šel z lebky, předměty z výklenků oživily tři golemy
 - [x] Zjistit, co v chrámu ovládá amulet ve tvaru obrněnce od [[Osoby a skupiny#Vilnius †|Vilniuse]] — golema ve východní chodbě spodního patra, **Malakai** mu může dávat rozkazy
@@ -10,22 +10,27 @@ Zjistit, co je [[Místa - Barovie#Jantarový chrám|Jantarový chrám]] zač a j
 	- Možná cesta: škvíra nad zříceným sloupem v hlavní síni, kterou proniká světlo zvenku
 - [ ] Prozkoumat zavřené dveře v západní chodbě spodního patra (podle Netharova ducha za nimi nejspíš nic živého není)
 - [ ] Prozkoumat jantarové podstavce a dveře v díře (podle Aldora se k nim dá dojít z druhé strany)
-	- Stojí o to [[Osoby a skupiny#Kazimir|Kazimír]], doufá, že napoví, jak osvobodit [[Osoby a skupiny#Patrina|Patrinu]]
+	- Stojí o to [[Osoby a skupiny#Kasimir Velikov|Kasimír]], doufá, že napoví, jak osvobodit [[Osoby a skupiny#Patrina|Patrinu]]
+		- Podle vize od Patriny se musí dotknout „sarkofágu“
 	- Dveře u podstavců vedou do východní chodby spodního patra a jsou magicky zavřené
-- [ ] Dostat se za magicky zavřené dveře (některé v západní chodbě spodního patra, dvoje ve východní)
+	- Domýšlíme se, že podstavce vězní nějaké (temné?) bytosti
+	- [x] [[Místa - Jantarový chrám#Druhá místnost s podstavci|Druhá místnost s podstavci]] — Kasimír se dotkl prostředního podstavce, v němž je [[Osoby a skupiny#Taraka Medes|Taraka Medes]]; podle něj to není ta správná místnost
+- [ ] Dostat se za magicky zavřené dveře (některé v západní chodbě spodního patra, jedny ve východní)
 	- Podle [[Osoby a skupiny#Aldor Quill|Aldora]] mají všechny stejné heslo, které nezná
 	- „Ve jménu Neumírajícího krále“ ani „ve jménu Zephyra“ je neotevřelo
 	- **Aureliovy** tři uhlíky ze žhavé sopky od [[Osoby a skupiny#Zephyros|Zephyra]] mohou dveře protavit
+	- **Malakaiův** golem jedny dveře ve východní chodbě vyrazil
+- [ ] Otevřít padací dveře ve stropě [[Místa - Jantarový chrám#Místnost s kostrami|místnosti s kostrami]] (zespod nejdou otevřít)
 - [ ] Zjistit, odkud je v hlavní síni cítit zápach smrti a shnilých knih vázaných v kůži
 - [ ] Zjistit, čí kroky jsme slyšeli z hlavní síně (**Aurelius** tam stopy nenašel)
 
 ## Potencionální poloha
-- [[Osoby a skupiny#Kazimir|Kazimir]] (soumračný elf žijící u [[Místa - Barovie#Argynvostholt|Argynvostholtu]]) zná cestu a nabídl, že je tam zavede, pokud mu pomohou [[Mnohá osvobození Ravenloftská|osvobodit]] duši jeho sestry [[Osoby a skupiny#Patrina|Patriny]] uvězněnou v [[Místa - Barovie#Ravenloft|Ravenloftu]]
+- [[Osoby a skupiny#Kasimir Velikov|Kasimir]] (soumračný elf žijící u [[Místa - Barovie#Argynvostholt|Argynvostholtu]]) zná cestu a nabídl, že je tam zavede, pokud mu pomohou [[Mnohá osvobození Ravenloftská|osvobodit]] duši jeho sestry [[Osoby a skupiny#Patrina|Patriny]] uvězněnou v [[Místa - Barovie#Ravenloft|Ravenloftu]]
 - [[Osoby a skupiny#Victoria †|Victoria]] byla nalezena na vrcholu hory [[Místa - Barovie#Ghakis, hora|Ghakis]] – chrám je pravděpodobně někde v tomto pohoří
 - [[Osoby a skupiny#Argynvost|Argynvost]] strážil Jantarový chrám, aby se tam nedostali zlí jedinci (zmínil [[Osoby a skupiny#Geodfrey Gwilym|Ser Goedfrey]])
 - Duch [[Osoby a skupiny#Ivan †|Ivana]] měl u sebe mapku se značkami v pohoří [[Místa - Barovie#Ghakis, hora|Ghakis]]
-- Vede k němu [[Místa - Barovie#Průsmyk Tsolenka|průsmyk Tsolenka]] — cesta překračuje řeku po mostě, u kterého stojí brána se zeleným plamenem (podle [[Osoby a skupiny#Kazimir|Kazimíra]], který se za bránu už neodvážil)
-- Z [[Osoby a skupiny#Patrina|Patriniy]] vize [[Osoby a skupiny#Kazimir|Kazimírovi]]: kolmá skála vysoko v horách s vysekaným průčelím ve skalní stěně
+- Vede k němu [[Místa - Barovie#Průsmyk Tsolenka|průsmyk Tsolenka]] — cesta překračuje řeku po mostě, u kterého stojí brána se zeleným plamenem (podle [[Osoby a skupiny#Kasimir Velikov|Kasimíra]], který se za bránu už neodvážil)
+- Z [[Osoby a skupiny#Patrina|Patriniy]] vize [[Osoby a skupiny#Kasimir Velikov|Kasimírovi]]: kolmá skála vysoko v horách s vysekaným průčelím ve skalní stěně
 
 ## Co víme o chrámu
 - Chrám patří bohu tajemství a magie [[Osoby a skupiny#Neferon|Neferonovi]]

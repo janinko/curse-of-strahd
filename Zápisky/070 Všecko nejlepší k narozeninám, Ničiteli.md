@@ -8,9 +8,9 @@
 - Na mostě přes [[Místa - Barovie#Měsíční řeka|Měsíční řeku]] nedaleko věže stál jezdec připravený k boji
 	- Na **Netharovo** oslovení nereagoval
 	- Když k němu **Aurelius** přiletěl a hodil po něm dýku, ta jím proletěla — jezdec se rozplynul v kouř, který se po **Aureliovi** sápal a lehce ho zranil, než zmizel
-- Dál nás průsmykem vedl [[Osoby a skupiny#Kazimir|Kazimír]], který ale u [[Místa - Barovie#Jantarový chrám|chrámu]] nikdy nebyl
+- Dál nás průsmykem vedl [[Osoby a skupiny#Kasimir Velikov|Kasimír]], který ale u [[Místa - Barovie#Jantarový chrám|chrámu]] nikdy nebyl
 	- Chvíli jsme hledali správnou odbočku a někteří z nás přitom prochladli
-	- Cestou nám Kazimír vyprávěl o [[Strád von Zarovič#Rahadin|Rahadinovi]] a o tom, jak [[Osoby a skupiny#Soumrační elfové|soumrační elfové]] kdysi přišli o svou zemi
+	- Cestou nám Kasimír vyprávěl o [[Strád von Zarovič#Rahadin|Rahadinovi]] a o tom, jak [[Osoby a skupiny#Soumrační elfové|soumrační elfové]] kdysi přišli o svou zemi
 - Krátce po poledni jsme dorazili k [[Místa - Barovie#Jantarový chrám|Jantarovému chrámu]]
 	- Průčelím byla kolmá skála se šesti jantarovými sochami v kápích a černým vchodem uprostřed
 	- Vstupní halou jsme procházeli opatrně — za jednou střílnou ležela mrtvola červeného mága s hůlkou tajemství

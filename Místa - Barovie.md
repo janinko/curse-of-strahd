@@ -121,8 +121,8 @@ title: Místa - Barovie
 - Někde v pohoří Balinok
 - Zdroj zlé moci
 - Vede k němu [[#Průsmyk Tsolenka|průsmyk Tsolenka]] v [[#Ghakis, hora|Ghakiském pohoří]]
-- Podle [[Osoby a skupiny#Kazimir|Kazimírovy]] vize od [[Osoby a skupiny#Patrina|Patriny]] jde o kolmou skálu vysoko v horách s vysekaným průčelím ve skalní stěně
-- Podle Kazimíra (který se k chrámu kdysi pokusil dostat) je vstup tvořen branou vysoko nad řekou — v bráně hoří zelený plamen
+- Podle [[Osoby a skupiny#Kasimir Velikov|Kasimírovy]] vize od [[Osoby a skupiny#Patrina|Patriny]] jde o kolmou skálu vysoko v horách s vysekaným průčelím ve skalní stěně
+- Podle Kasimíra (který se k chrámu kdysi pokusil dostat) je vstup tvořen branou vysoko nad řekou — v bráně hoří zelený plamen
 - Popis chrámu po patrech a místnostech: [[Místa - Jantarový chrám]]
 ## Kamenné kruhy
 - Několik kamenných kruhů, nacházejících se různě po Barovii

@@ -24,4 +24,4 @@
 - [[Osoby a skupiny#Vilnius †|Vilnius]] se při výslechu proměnil v tvora s jedním velkým zeleným okem, zabili jsme ho
 - V hrobce [[Místa - Barovie#Jantarový chrám|Jantarového chrámu]] ožili tři golemové, když jsme mrtvým vzali předměty, porazili jsme je
 - V hlavní síni [[Místa - Barovie#Jantarový chrám|Jantarového chrámu]] zaútočily dva divné stalaktity, rychle jsme je zabili
-
+- V místnosti s kostrami v [[Místa - Barovie#Jantarový chrám|Jantarovém chrámu]] na nás z koster a ze stěn vylezli duchové, porazili jsme je

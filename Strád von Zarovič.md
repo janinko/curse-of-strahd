@@ -142,7 +142,7 @@ Bratr
 	- Řekl nám, ať najdeme jeho meč v katakombách [[Místa - Barovie#Ravenloft|Ravenloftu]]
 ### Rahadin
 soumračný elf
-- podle [[Osoby a skupiny#Kazimir|Kazimíra]] odmítl poslušnost elfímu princi, byl za to králem vyhoštěn a z pomsty se přidal k invazní armádě, která [[Osoby a skupiny#Soumrační elfové|soumračné elfy]] téměř vyhladila
+- podle [[Osoby a skupiny#Kasimir Velikov|Kasimíra]] odmítl poslušnost elfímu princi, byl za to králem vyhoštěn a z pomsty se přidal k invazní armádě, která [[Osoby a skupiny#Soumrační elfové|soumračné elfy]] téměř vyhladila
 - za odměnu se stal čestným členem rodiny
 - nikdy neprojevil soucit — od té doby je v jeho okolí slyšet křik těch, které zabil
 - zradil ostatní [[Osoby a skupiny#Soumrační elfové|soumračné elfy]] a přidal se k Barovovi

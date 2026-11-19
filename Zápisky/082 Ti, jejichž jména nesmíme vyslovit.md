@@ -6,7 +6,7 @@
 		- Byly u ní dva divné stalaktity, které na **Rheyu** skočily a zaútočily
 		- Rychle jsme je společně zabili
 - **Aurelius** hledal v síni stopy toho, kdo tu chodil, ale našel jen pasti
-- [[Osoby a skupiny#Kazimir|Kazimír]] začínal být více nervózní a chtěl prozkoumat jantarové podstavce
+- [[Osoby a skupiny#Kasimir Velikov|Kasimír]] začínal být více nervózní a chtěl prozkoumat jantarové podstavce
 	- Doufá, že by mohly napovědět, jak osvobodit jeho sestru [[Osoby a skupiny#Patrina|Patrinu]]
 - Pustili jsme se proto do východní chodby spodního patra
 	- Dvoje dveře jsou magicky zavřené, jedny z nich vedou do místnosti s dírou a podstavci

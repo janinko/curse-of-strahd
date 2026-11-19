@@ -18,6 +18,6 @@
 		- přestože si myslel, že bude mít stínovou podobu, havranova křídla byla popelavě šedá a jedno jeho oko bylo zakaleně bílé
 ## 19. Oťávra
 - Ráno se ukázalo, že je samota léta zničena a majitelé mrtví
-- Vydali jsme se směrem k [[Osoby a skupiny#Soumrační elfové|Elfí]] osadě, abysme od [[Osoby a skupiny#Kazimir|Kazimíra]] zjistili více o [[Místa - Barovie#Jantarový chrám|Jantarovém chrámu]]
+- Vydali jsme se směrem k [[Osoby a skupiny#Soumrační elfové|Elfí]] osadě, abysme od [[Osoby a skupiny#Kasimir Velikov|Kasimíra]] zjistili více o [[Místa - Barovie#Jantarový chrám|Jantarovém chrámu]]
 - Diskutovali jsme, jestli chceme přijmout pozvánku [[Strád von Zarovič|Stráda]] na večeří na [[Místa - Barovie#Ravenloft|hradě]]
 	- **Nethar** [[Osoby a skupiny#Ezmerelda|Ezmeraldě]] ukázal [[Van Richtenův deník|list z Van Richtenova deníku]], aby měla všechny informace předtím, než bude riskovat svůj život pro jeho záchranu

@@ -1,6 +1,6 @@
 ## 19. Oťávra
 - Stoupali jsme [[Místa - Barovie#Průsmyk Tsolenka|průsmykem Tsolenka]] hlouběji do [[Místa - Barovie#Ghakis, hora|Ghakiského pohoří]]
-	- Po cestě jsme [[Osoby a skupiny#Kazimir|Kazimíra]] vyzpovídali, co všechno o [[Místa - Barovie#Jantarový chrám|Jantarovém chrámu]] ví
+	- Po cestě jsme [[Osoby a skupiny#Kasimir Velikov|Kasimíra]] vyzpovídali, co všechno o [[Místa - Barovie#Jantarový chrám|Jantarovém chrámu]] ví
 		- Vyprávěl nám o své vizi od [[Osoby a skupiny#Patrina|Patriny]]: kolmá skála vysoko v horách s vysekaným průčelím ve skalní stěně
 		- Sám se tam kdysi vydal - došel průsmykem k bráně u mostu přes řeku, v níž hořel zelený plamen. Dál se však neodvážil.
 - Při kraji cesty jsme zahlédli [[Místa - Barovie#Výklenek se svíčkami|výklenek]] vysoko ve skále

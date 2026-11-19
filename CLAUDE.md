@@ -59,7 +59,7 @@ Fakta (vlastnosti postav, popis lokací, zjištěné informace) patří do pří
 
 - Soubor začíná nadpisem s herním datem: `## 21. Oťávra`. Session přesahující půlnoc má jeden takový nadpis pro každý den.
 - **První úroveň odrážek = scény** (nebo důležité podscény). Pište je jako úvod do scény, ne jako výčet faktů.
-  - Příklad: *"Vydali jsme se k elfům, požádat Kazimíra, aby nám dělal průvodce"* — říká co, proč a nastavuje kontext.
+  - Příklad: *"Vydali jsme se k elfům, požádat Kasimíra, aby nám dělal průvodce"* — říká co, proč a nastavuje kontext.
 - Sub-odrážky rozvádí klíčové momenty scény.
 - Méně důležité scény dostanou méně prostoru — stačí jedna odrážka s odkazem.
 - Pokud scéna k něčemu vedla (konec boje, výsledek jednání), nevynechat to.
@@ -91,6 +91,8 @@ Fakta (vlastnosti postav, popis lokací, zjištěné informace) patří do pří
 - Časovou perspektivu držet v době děje: *"(tehdy už bývalý) pán"* znamená bývalý z pohledu vypravěče dnes, ne v době vyprávěné události.
 - Procedurální detaily bez dopadu na děj (kdo první přeřízl lano) do zápisku nepatří.
 - Vysvětlení, jak funguje schopnost postavy, a nejisté detaily o tom, kde přesně předmět je, do zápisku nepatří.
+- Pokud postava při vyprávění pojmenuje věc po svém a z kontextu nebo odkazu poblíž je jasné, o co jde, lze její slovo ponechat v uvozovkách kvůli autenticitě (*Kasimírův „sarkofág“*).
+- Přímá řeč v ručních poznámkách bývá zkrácená. V zápisku ji lze stylisticky přeformulovat, aby zněla přirozeně, pokud se nemění význam.
 
 ### Styl
 
@@ -99,7 +101,7 @@ Fakta (vlastnosti postav, popis lokací, zjištěné informace) patří do pří
   - Špatně: *"Narazili jsme na mrtvolu — ožila a strhl se boj"*
   - Správně: odrážka *"Narazili jsme na mrtvolu"* a pod ní sub-odrážka *"Ožila a strhl se boj"*
 - Hráčské postavy tučně: **Malakai**, **Nethar**, **Rheya**, **Aurelius**
-- Ostatní postavy a místa jako Obsidian odkazy: `[[Osoby a skupiny#Kazimir|Kazimír]]`
+- Ostatní postavy a místa jako Obsidian odkazy: `[[Osoby a skupiny#Kasimir Velikov|Kasimír]]`
 - Název souboru: číslo + výstižný název zachycující téma session (ne doslovný popis)
   - Minimálně 2 slova
   - Nesmí být tak obecné, aby sedělo na jakoukoliv session

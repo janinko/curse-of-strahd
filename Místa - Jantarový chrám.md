@@ -47,6 +47,13 @@ title: Místa - Jantarový chrám
 	- Vlevo směrem na jih: [[#Místnost se zbrojí|místnost se zbrojí]]
 - Ze severovýchodního a severozápadního balkonku vedou dveře do [[#Severovýchodní svatyně|svatyní]]
 - Ve spodním patře jsou pod hlavním balkonem velké dveře do [[#Hrobka|hrobky]]
+- Na zdi za sochou jsou dvoje dveře; levé (severozápadní) jsou vyražené a vedou do [[#Místnost s kostrami|místnosti s kostrami]]
+
+### Místnost s kostrami
+- Za levými dveřmi na zdi za sochou v hlavní síni
+- Leží tu několik koster
+	- Z koster a ze stěn vylezli duchové a zaútočili na nás (zničeni)
+- Ve stropě jsou tajné padací dveře, zespod nejdou otevřít
 
 ## Horní patro
 
@@ -133,7 +140,9 @@ title: Místa - Jantarový chrám
 
 ### Spodní východní chodba
 - Podobná západní, jen její severní část je zřícená a zasypaná
-- Dvoje dveře jsou zavřené magicky (neotevřeny); jedny z nich vedou do [[#Místnost s podstavci|místnosti s podstavci]]
+- Dvoje dveře jsou zavřené magicky
+	- Jedny vedou do [[#Místnost s podstavci|místnosti s podstavci]] (neotevřeny)
+	- Druhé vedou do [[#Druhá místnost s podstavci|druhé místnosti s podstavci]] (vyrazil je **Malakaiův** golem)
 - Pracovna, podle vybavení a malé postele, která unese trpaslíka, nejspíš trpasličí artificerky z [[#Hrobka|hrobky]]
 - Místnost s golemem, kterého ovládá amulet ve tvaru obrněnce od [[Osoby a skupiny#Vilnius †|Vilniuse]] (golemovi dává rozkazy **Malakai**)
 
@@ -142,3 +151,8 @@ title: Místa - Jantarový chrám
 - Tři jantarové podstavce — v každém zřejmě něco uvězněno (duše?)
 - Magicky očarované dveře vedou do [[#Spodní východní chodba|spodní východní chodby]]
 	- Podle [[Osoby a skupiny#Aldor Quill|Aldora]] je netřeba je otevírat, dá se k nim snadno dojít z druhé strany
+
+### Druhá místnost s podstavci
+- Podobná [[#Místnost s podstavci|místnosti s podstavci]], také se třemi jantarovými podstavci
+- Vedou do ní magicky zavřené dveře ze [[#Spodní východní chodba|spodní východní chodby]]
+- V prostředním podstavci, naproti dveřím, je uvězněná entita [[Osoby a skupiny#Taraka Medes|Taraka Medes]], „hrobní červ“
