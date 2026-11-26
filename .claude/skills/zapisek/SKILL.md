@@ -53,10 +53,13 @@ Styl grill-me: vyptávat se, dokud není každá scéna srozumitelná natolik, a
 - Když odpověď otevře další nejasnost, doptat se v dalším tahu, než se přejde k další scéně.
 - Otázky formulovat konkrétně, s citací z poznámek: *„U řádku ‚S dal papíry‘: komu je dal?“*, ne *„Kdo dostal papíry?“*.
 - Nabídnuté možnosti jen tam, kde mají zdroj (repo). Jinak otevřená otázka.
+- Neptat se na to, co plyne z dřívějších odpovědí, z rešerše (kdo má jaké kouzlo či předmět) nebo z běžného významu slova („pokus“ naznačuje, že se nepovedl). Odvozenou věc rovnou napsat do shrnutí, kde ji uživatel případně opraví.
+- Na detaily bez narativní váhy (přesná stěna, přesné pořadí kroků) se neptat.
 
 Typické díry v poznámkách, které je třeba aktivně hledat (seznam není a nemůže být úplný):
 
 - jak scéna skončila, když poznámky končí uprostřed (boj, sázka, jednání)
+- čím začal boj nebo jiná nečekaná událost a co kdo zrovna dělal; interakce mezi postavami bývá materiál do zápisku
 - přesné počty (kolik nepřátel, kolik duchů), kdykoliv je v poznámkách plurál
 - kdo co udělal a kdo co dostal; zkratky jedním písmenem (S, Z, N) a chybějící adresát
 - co postavy přímo viděly či slyšely versus co si domyslely
@@ -79,11 +82,13 @@ Po poslední scéně vypsat **shrnutí porozumění scénu po scéně**, plain t
 - herní den každé scény (a rozdělení přes půlnoc, pokud nastalo)
 - které fakty půjdou do kterého dokumentu
 
+Shrnutí poslat samostatně, až když nezbývá žádná otevřená otázka.
+
 Zároveň nabídnout **3 až 5 názvů** zápisku podle pravidel v `CLAUDE.md`, s jednou větou, k čemu název odkazuje. Počkat na schválení shrnutí a volbu názvu. Opravy zapracovat do shrnutí a znovu potvrdit, pokud byly věcné.
 
 ## Fáze 5: Zápisek
 
-Napsat jen `Zápisky/<číslo> <název>.md` podle `CLAUDE.md`. Zobrazit uživateli a počkat na OK nebo úpravy. Dál se pokračuje až po schválení, aby se případná chyba neroznesla do dalších souborů.
+Napsat jen `Zápisky/<číslo> <název>.md` podle `CLAUDE.md` a počkat na OK nebo úpravy. Dál se pokračuje až po schválení, aby se případná chyba neroznesla do dalších souborů.
 
 Před další fází zápisek znovu načíst z disku; uživatel ho mohl mezitím upravit.
 

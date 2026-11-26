@@ -234,6 +234,7 @@ Kalendář:
 - [[081 Zavalení prací]]
 - [[082 Ti, jejichž jména nesmíme vyslovit]]
 - [[083 Nedotýkat se exponátů]]
+- [[084 Kostlivci ve skříni]]
 - Poslední datum pro večeři v [[Místa - Barovie#Ravenloft|Ravenloftu]]
 ### 22. Oťávra 735 🌓
 ### 23. Oťávra 735 

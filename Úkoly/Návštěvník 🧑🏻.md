@@ -59,3 +59,8 @@ Při meditaci v [[Místa - Barovie#Lovecká chata|lovecké chatě]] postava při
 	- Za to po mně chce magické knihy, svitky nebo informace z [[Místa - Barovie#Jantarový chrám|Jantarového chrámu]]
 - Při odpočinku v [[Místa - Barovie#Jantarový chrám|chrámu]] jsem Firanovi předal papíry od mrtvého červeného mága
 	- „[[Osoby a skupiny#Sas Tan|Sas Tan]] je prefíkaný mág. Nepřekvapuje mě, že [[Osoby a skupiny#Rudí mágové z Thay|Rudí mágové z Thay]] poslali výpravu i sem."
+#### 21. Oťávra
+- Krabana v [[Místa - Jantarový chrám#Hlavní síň|chrámu]] zabila chapadlovitá bytost; s Firanovou pomocí jsem ho znovu vyvolal
+- Při meditaci se mi zjevila moje předchozí inkarnace, kaligraf, a nabízela mi, co si přeju
+	- Odpověděl jsem, že si přeju, aby tu temné bytosti zůstaly uvězněné navždy
+	- Firan se do toho vložil: „Doufám, že nebudeš tak hamižný, abys požadoval jiné dary než ty ode mě.“

@@ -102,6 +102,7 @@ Fakta (vlastnosti postav, popis lokací, zjištěné informace) patří do pří
   - Správně: odrážka *"Narazili jsme na mrtvolu"* a pod ní sub-odrážka *"Ožila a strhl se boj"*
 - Hráčské postavy tučně: **Malakai**, **Nethar**, **Rheya**, **Aurelius**
 - Ostatní postavy a místa jako Obsidian odkazy: `[[Osoby a skupiny#Kasimir Velikov|Kasimír]]`
+- Předmět, který už má ve wiki zavedené české pojmenování, psát tak, ne zkratkou z poznámek (*„magický vak“*, ne *„BoH“*)
 - Název souboru: číslo + výstižný název zachycující téma session (ne doslovný popis)
   - Minimálně 2 slova
   - Nesmí být tak obecné, aby sedělo na jakoukoliv session

@@ -1,5 +1,6 @@
 # Strádovo prokletí
 ## Epizody
+[[084 Kostlivci ve skříni]]  
 [[083 Nedotýkat se exponátů]]  
 [[082 Ti, jejichž jména nesmíme vyslovit]]  
 [[081 Zavalení prací]]  
@@ -9,7 +10,6 @@
 [[077 Facka za všechny prachy]]  
 [[076 Koberec versus brnění]]  
 [[075 Hostina duchů]]  
-[[074 Mrtví furt ožívají]]  
 Zbytek viz vlevo.
 ## Úkoly
 ### Nové a aktualizované

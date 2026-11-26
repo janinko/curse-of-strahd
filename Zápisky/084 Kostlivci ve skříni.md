@@ -1,0 +1,32 @@
+## 21. Oťávra
+- Vydali jsme se do horního patra hledat, kam vedou padací dveře z [[Místa - Jantarový chrám#Místnost s kostrami|místnosti s kostrami]]
+	- Podle **Aureliových** instrukcí jsme odměřili, [[Místa - Jantarový chrám#Severozápadní svatyně|kde by měly být]] - byla tam jen stěna
+	- **Malakai** ji prozkoumal a našel v ní tajné dveře
+- Za nimi byla [[Místa - Jantarový chrám#Místnost s lebkami|místnost přeplněná lebkami]] a na stropě truhla
+	- **Rheya** kouzlila a **Nethar** si četl
+	- **Malakai** se tak začal z nudy lebkami prohrabovat
+	- Házel je **Netharovi** k nohám, až jedna začala hořet a zaútočila
+		- **Nethara** to namíchlo a pokusil se lebku seřvat ať je nechá být. Ona radši vybouchla
+		- Zničili jsme ji a **Malakai** ji schoval do svého magického vaku
+			- Teďka už má lebky dvě
+- Truhlu jsme se pokoušeli sundat celou, ale byla ke stropu něčím pevně přilepená
+	- Nepovedlo se ani vypáčit zámek šperháky
+	- Nakonec ji **Malakai** otevřel páčidlem
+- V ten moment se lebky propadly o patro níž a z truhly vypadla jediná lebka
+	- Začala hořet a zaútočila
+	- Zničili jsme ji a **Malakai** ji také schoval do svého magického vaku
+		- Teďka už má lebky tři!
+- **Rheya** zjistila, že ve zdi, kterou předtím zakrývaly lebky, je abjurační magie
+	- Dál jsme ji nezkoumali, protože **Malakai** už chtěl jít spát
+- Ještě před odpočinkem jsme se vrátili ke [[Místa - Jantarový chrám#Hlavní síň|škvíře ve stropě hlavní síně]]
+	- Na **Rheyin** popud tam **Nethar** poslal Krabana zjistit, jestli se tudy dá dostat ven
+	- Něco slizkého a chapadlovitého ho tam zabilo
+	- **Nethar** se tu bytost dlouho pokoušel vytáhnout a **Aurelius** na ni zkoušel eldritch blasty, obojí marně
+	- Nakonec ji zabil **Aureliův** fireball
+	- Usoudili jsme, že by se tudy ven dalo prolézt, i když těžko
+- **Nethar** s [[Osoby a skupiny#Firan|Firanovou]] pomocí znovu vyvolal Krabana
+- Uložili jsme se k dlouhému odpočinku
+	- **Netharovi** se při meditaci zjevila jeho předchozí inkarnace kaligrafa
+		- Zřejmě ovlivněn chrámem mu kaligraf začal nabízet, co si přeje
+		- **Nethar** odpověděl, že si přeje, aby zde temné bytosti zůstaly uvězněny navždy
+	- Ostatní měli podobné sny

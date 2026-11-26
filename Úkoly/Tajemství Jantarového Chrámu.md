@@ -7,7 +7,10 @@ Zjistit, co je [[Místa - Barovie#Jantarový chrám|Jantarový chrám]] zač a j
 - [ ] Dostat se ze zasypaného chrámu
 	- Vchod je zasypaný nejméně 40 stop kamene a sněhu
 	- Možná cesta: odtok v západní místnosti hrobky vede 70 stop dolů k mříži, za kterou je vidět světlo
+		- Mříž v podlaze hrobky se **Rheye** nepodařilo vypáčit
 	- Možná cesta: škvíra nad zříceným sloupem v hlavní síni, kterou proniká světlo zvenku
+		- Číhala v ní chapadlovitá bytost, která zabila Krabana (zabita)
+		- Usoudili jsme, že by se tudy ven dalo prolézt, i když těžko
 - [ ] Prozkoumat zavřené dveře v západní chodbě spodního patra (podle Netharova ducha za nimi nejspíš nic živého není)
 - [ ] Prozkoumat jantarové podstavce a dveře v díře (podle Aldora se k nim dá dojít z druhé strany)
 	- Stojí o to [[Osoby a skupiny#Kasimir Velikov|Kasimír]], doufá, že napoví, jak osvobodit [[Osoby a skupiny#Patrina|Patrinu]]
@@ -20,7 +23,8 @@ Zjistit, co je [[Místa - Barovie#Jantarový chrám|Jantarový chrám]] zač a j
 	- „Ve jménu Neumírajícího krále“ ani „ve jménu Zephyra“ je neotevřelo
 	- **Aureliovy** tři uhlíky ze žhavé sopky od [[Osoby a skupiny#Zephyros|Zephyra]] mohou dveře protavit
 	- **Malakaiův** golem jedny dveře ve východní chodbě vyrazil
-- [ ] Otevřít padací dveře ve stropě [[Místa - Jantarový chrám#Místnost s kostrami|místnosti s kostrami]] (zespod nejdou otevřít)
+- [x] Zjistit, kam vedou padací dveře ve stropě [[Místa - Jantarový chrám#Místnost s kostrami|místnosti s kostrami]] — do [[Místa - Jantarový chrám#Místnost s lebkami|místnosti s lebkami]] za tajnými dveřmi v severozápadní svatyni
+- [ ] Zjistit, co skrývá abjurační magie ve zdi [[Místa - Jantarový chrám#Místnost s lebkami|místnosti s lebkami]]
 - [ ] Zjistit, odkud je v hlavní síni cítit zápach smrti a shnilých knih vázaných v kůži
 - [ ] Zjistit, čí kroky jsme slyšeli z hlavní síně (**Aurelius** tam stopy nenašel)
 
@@ -43,6 +47,7 @@ Zjistit, co je [[Místa - Barovie#Jantarový chrám|Jantarový chrám]] zač a j
 	- „Chrám ukrývá pozůstatky vážných zlých bytostí, které zde jsou uvězněny."
 	- Na otázku, jestli máme uvězněné bytosti propustit, pokud z chrámu něco získá Strád: „Zlo musí zůstat uvězněné v chrámu."
 	- „Strád vede armádu údolím." — z jejich reakce usuzujeme, že na ně kdysi zaútočila Strádova armáda
+- Chrám zřejmě ovlivňuje sny: **Netharovi** při meditaci jeho předchozí inkarnace nabízela, co si přeje, a ostatní měli podobné sny
 - Chrám je spjatý s [[Místa - Barovie#Argynvostholt|Argynvostholtem]]: kromě Argynvostovy stráže v něm podle kreseb kdysi možná pobývali jeho vojáci a duchové jeho vojáků tu byli uvěznění ve zvrácené hostině
 - V hrobce pod balkonem leží mrtví s tituly jako „pán pečetí" a „hlavní artificer"
 	- Jedna z nich byla trpasličí artificerka, která podle nápisu vytvořila konstrukty

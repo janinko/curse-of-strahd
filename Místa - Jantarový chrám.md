@@ -40,7 +40,9 @@ title: Místa - Jantarový chrám
 	- Po otřesech jí chybí jedna ruka
 - Na odpočívadle jantarová stěna; po jejím doteku se **Nethar** rozkašlal černým hlenem
 - Po otřesech je jeden sloup zřícený
-	- Nad ním je škvíra, kterou dovnitř proniká světlo zvenku; důkladně jsme ji nezkoumali
+	- Nad ním je škvíra, kterou dovnitř proniká světlo zvenku
+		- Číhala v ní slizká chapadlovitá bytost (zabita)
+		- Dá se jí asi prolézt ven, i když těžko
 - Dveře z hlavního balkonu
 	- Přímo vpravo: [[#Východní část horního patra|díra v podlaze a východní část]]
 	- Přímo vlevo: [[#Nocležiště druidů|nocležiště druidů]]
@@ -53,7 +55,7 @@ title: Místa - Jantarový chrám
 - Za levými dveřmi na zdi za sochou v hlavní síni
 - Leží tu několik koster
 	- Z koster a ze stěn vylezli duchové a zaútočili na nás (zničeni)
-- Ve stropě jsou tajné padací dveře, zespod nejdou otevřít
+- Ve stropě jsou tajné padací dveře do [[#Místnost s lebkami|místnosti s lebkami]], zespod nejdou otevřít
 
 ## Horní patro
 
@@ -82,6 +84,15 @@ title: Místa - Jantarový chrám
 - Předsálí a svatyně — zrcadlový obraz těch severovýchodních
 - Ve svatyni dvě vyschlá těla (zřejmě dřívější oběti pasti) a na konci magická socha bez tváře
 - Socha vydávala očarování — kdo se na ni zahleděl, zůstal omámeně stát (zničena **Aureliem**)
+- V severní stěně svatyně jsou tajné dveře do [[#Místnost s lebkami|místnosti s lebkami]]
+
+### Místnost s lebkami
+- Za tajnými dveřmi v severní stěně [[#Severozápadní svatyně|severozápadní svatyně]], nad [[#Místnost s kostrami|místností s kostrami]]
+- Byla přeplněná lebkami; jedna začala hořet a zaútočila (zničena, má **Malakai**)
+- Na stropě pevně přilepená truhla
+	- Po jejím otevření se lebky propadly padacími dveřmi do [[#Místnost s kostrami|místnosti s kostrami]]
+	- Uvnitř byla jen lebka, která začala hořet a zaútočila (zničena, má **Malakai**)
+- Ve zdi, kterou zakrývaly lebky, je abjurační magie
 
 ### Horní západní chodba
 - V chodbě ležela ohořelá mrtvola člověka a tři lebky — ožily a zaútočily (zničeny)
